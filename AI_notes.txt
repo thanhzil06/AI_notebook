@@ -1,0 +1,14 @@
+WHICH
+1. GitHub Copilot  (Assists with coding in VS Code, including code review, unit test generation, and tasks using custom skills such as Diagram Design and PMT Solution Develop.)
+
+2. Gemini (Helps brainstorm technical solutions, compare approaches, and summarize documents.)
+
+3. Claude (Helps analyze detailed requirements, review source code, and explain complex logic.)
+
+4. Microsoft Copilot  (Creates PowerPoint presentations, summarizes information from internal Bosch sources, and drafts documents.)
+
+5. MosAIc Foundry  (Provides plugins and reusable skills that teams can install and use with GitHub Copilot in VS Code.)
+
+6. DevFlow (Runs engineering workflows using reusable toolboxes. For example, the PMT toolbox analyzes a change request, refines its requirements, and generates a draft epic.)
+
+
