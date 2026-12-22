@@ -1,6 +1,4 @@
-# AI_notebook
-
-My prompting template
+# My prompting template
 
 ---
 
