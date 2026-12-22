@@ -1,7 +1,4 @@
 # My prompting template
-
----
-
 ## Role: 
 - I'm a DevOps/Backend/Frontend developer who just takes over this source code.
 
