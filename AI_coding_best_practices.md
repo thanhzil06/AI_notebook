@@ -1,8 +1,6 @@
 # AI learning
 Self-note to learn AI best practices.
 
-  • 
-
 ---
 
 ## Modern Coding Agents
@@ -73,7 +71,7 @@ Self-note to learn AI best practices.
 	• Prefer plan → apply for multi-step work; keep each step small and reviewable
 	• Keep outputs focused and actionable; prefer commands or concise status summaries
 
-# Example Prompt (Refactor, File Edits Applied):
+## Example Prompt (Refactor, File Edits Applied):
 	Role: Senior TypeScript engineer.
 	Context: Node 20, Jest; repo uses src/ and test/.
 	Target: src/auth/token.ts#getUserToken duplicates retry/backoff logic.
@@ -88,8 +86,7 @@ Self-note to learn AI best practices.
 		• npm test -- test/auth/token.spec.ts
 	Out of scope:
 		• Do not modify unrelated modules or configuration files
-		
-		
+				
 ## Performance Awareness & AI-Assisted Reviews
 - AI code often needs optimization — combine performance checks with AI reviews
   - Performance Issues to Watch
@@ -97,11 +94,17 @@ Self-note to learn AI best practices.
   - Too many nested loops
   - Blocking I/O operations
   - Memory leaks in handlers
+
 - AI Double-Loop Reviews
-   - Ask for risk analysis and efficiency
+  - Ask for risk analysis and efficiency
   - Request missing test cases
   - Generate PR descriptions
   - Review for security, performance, edge cases
   - "Find 3 issues with this code and suggest fixes"
   
 > ✓ When creating a PR, ask: "Write a concise PR description from these changes: [summary]"
+
+## References
+- [12 Best Practices to use AI in coding in 2026](https://www.questera.ai/blogs/12-best-practices-to-use-ai-in-coding-in-2026)
+- [GitHub: AI coding best practices for modern development](https://github.com/kurdin/ai-coding-best-practices-for-modern-development)
+- [AI coding best practices in 2025](https://dev.to/ranndy360/ai-coding-best-practices-in-2025-4eel)
